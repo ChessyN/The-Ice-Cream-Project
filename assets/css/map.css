@@ -1,0 +1,119 @@
+h1 {
+  text-align: center;
+  padding: 4.0rem 0 1.6rem;
+}
+h3 {
+  margin: 2.4rem 0 1.6rem;
+  text-align: center;
+}
+/* store */
+.section-store {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 6.4rem;
+}
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem .8rem;
+  justify-content: center;
+}
+.card {
+  width: 100%;
+  max-width: 294px;
+  border: .1rem solid var(--base-color-black);
+  padding: .8rem;
+  padding-bottom: 3.2rem;
+  border-radius: 4.0rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {
+  transform: translate(-2px, -2px);
+  /* box-shadow: 4px 4px 10px rgba(0,0,0,0.1); */
+  /*background-color: var(--main-color);*/
+}
+.card.active {
+  background-color: var(--main-color);
+}
+.card img {
+  width: 100%;
+  margin-bottom: 1.2rem;
+  border-radius: 3.2rem;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+.card h4 {
+  padding: 0 1.6rem;
+}
+.card ul {
+  margin-top: .8rem;
+  margin-bottom: .4rem;
+  padding: 0 1.6rem;
+}
+.card li {
+  font-size: 1.4rem;
+  list-style: disc;
+  margin-left: 1.6rem;
+}
+@media screen and (max-width: 1231px) {
+  .section-store {
+    padding-left: 1.6rem;
+    padding-right: 1.6rem;
+  }
+  .card {
+    max-width: calc(33% - 4px);
+  }
+}
+@media screen and (max-width: 929px) {
+  .card {
+    max-width: calc(50% - 4px);
+  }
+}
+@media screen and (max-width: 627px) {
+  .card {
+    max-width: 100%;
+  }
+}
+
+/* map */
+.section-map {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-bottom: 4rem;
+}
+.section-map img {
+  width:100%;
+  max-width: 1200px;
+  opacity: 0;
+}
+.map {
+  background-image: url(../images/maps/map-default.png);
+  background-size: cover;
+  background-position: center;
+  width:100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 6.4rem;
+}
+@media screen and (max-width: 1231px) {
+  .map {
+    border-radius: 0;
+  }
+}
+@media screen and (max-width: 960px) {
+  h1 {
+    text-align: center;
+    padding-top: 4.0rem;
+  }
+}
+
+.section-bottom {
+  text-align: center;
+  margin-bottom: 8rem;
+}
+@media screen and (max-width: 1231px) {
+  .section-bottom {
+    padding-left: 1.6rem;
+    padding-right: 1.6rem;
+  }
+}
