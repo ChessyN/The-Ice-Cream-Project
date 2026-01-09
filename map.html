@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ice Cream Project</title>
+  <link rel="stylesheet" href="assets/css/destyle.css">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/map.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Shrikhand&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-wrapper">
+      <a href="index.html"><img class="logo" src="assets/images/logo.png" alt="logo"></a>
+      <div class="menu-wrapper">
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label class="menu-icon" for="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <div class="overlay"></div>
+        <nav class="menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="map.html">Map</a></li>
+            <li><a href="make-your-own.html">Make Your Own</a></li>
+          </ul>
+        </nav>
+      </div>
+      <!--
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="map.html">Map</a></li>
+          <li><a href="make-your-own.html">Make Your Own</a></li>
+        </ul>
+      </nav>-->
+    </div>
+  </header>
+  <main>
+    <h1>Ice Cream Spots in Vancouver</h1>
+    <section class="section-map">
+      <div class="map">
+      <img src="assets/images/maps/map-default.png" usemap="#ImageMap" alt="" />
+      <map name="ImageMap">
+        <area shape="circle" coords="991,414,44" href="javascript:void(0)" data-map="la-casa-gelato" alt="La Casa Gelato" />
+        <area shape="circle" coords="763,429,43" href="javascript:void(0)" data-map="granville-island" alt="Gelato Del Mercato" />
+        <area shape="circle" coords="676,474,42" href="javascript:void(0)" data-map="rain-or-shine" alt="Rain or Shine" />
+        <area shape="circle" coords="870,571,44" href="javascript:void(0)" data-map="rain-or-shine" alt="Rain or Shine" />
+        <area shape="circle" coords="233,492,44" href="javascript:void(0)" data-map="rain-or-shine" alt="Rain or Shine" />
+        <area shape="circle" coords="2209,390,43" href="javascript:void(0)" data-map="rocky-point" alt="Rocky Point Ice Cream" />
+        <area shape="circle" coords="1844,893,43" href="javascript:void(0)" data-map="rocky-point" alt="Rocky Point Ice Cream" />
+        <area shape="circle" coords="1045,90,44" href="javascript:void(0)" data-map="earnest" alt="Ernest Ice Cream" />
+        <area shape="circle" coords="1085,395,44" href="javascript:void(0)" data-map="earnest" alt="Ernest Ice Cream" />
+        <area shape="circle" coords="924,476,43" href="javascript:void(0)" data-map="earnest" alt="Ernest Ice Cream" />
+        <area shape="circle" coords="993,625,43" href="javascript:void(0)" data-map="earnest" alt="Ernest Ice Cream" />
+        <area shape="circle" coords="897,349,43" href="javascript:void(0)" data-map="soft-peak" alt="Soft Peaks Ice Cream" />
+        <area shape="circle" coords="1442,782,42" href="javascript:void(0)" data-map="soft-peak" alt="Soft Peaks Ice Cream" />
+        <area shape="circle" coords="706,1001,44" href="javascript:void(0)" data-map="soft-peak" alt="Soft Peaks Ice Cream" />
+        <area shape="circle" coords="1483,823,43" href="javascript:void(0)" data-map="yogen-fruz" alt="Yogen Früz" />
+        <area shape="circle" coords="1484,782,41" href="javascript:void(0)" data-map="stuffie-pastries" alt="Stuffies Pastries" />
+        <area shape="circle" coords="2337,973,44" href="javascript:void(0)" data-map="stuffie-pastries" alt="Stuffies Pastries" />
+        <area shape="circle" coords="1275,169,43" href="javascript:void(0)" data-map="stuffie-pastries" alt="Stuffies Pastries" />
+      </map>
+      </div>
+    </section>
+    <section class="section-store">
+      <!--<h3>Store</h3>-->
+      <div class="card-container">
+        <div class="card" data-map="la-casa-gelato">
+          <img src="assets/images/la-casa-gelato.jpg" alt="La Casa Gelato">
+          <h4>La Casa Gelato</h4>
+          <ul>Location:
+            <li>Vancouver</li>
+          </ul>
+        </div>
+        <div class="card" data-map="granville-island">
+          <img src="assets/images/granville-island.jpg" alt="Gelato Del Mercato">
+          <h4>Gelato Del Mercato</h4>
+          <ul>Location:
+            <li>Granville Island</li>
+          </ul>
+        </div>
+        <div class="card" data-map="rain-or-shine">
+          <img src="assets/images/rain-or-shine.JPG" alt="Rain or Shine">
+          <h4>Rain or Shine</h4>
+          <ul>Location:
+            <li>Vancouver (3 stores)</li>
+          </ul>
+        </div>
+        <div class="card" data-map="rocky-point">
+          <img src="assets/images/rockey-point1.jpg" alt="Rocky Point Ice Cream">
+          <h4>Rocky Point Ice Cream</h4>
+          <ul>Location:
+            <li>New Westminster</li>
+            <li>Port Moody</li>
+            <li>Port Coquitlam</li>
+            <li>Coquitlam</li>
+          </ul>
+        </div>
+        <div class="card" data-map="earnest">
+          <img src="assets/images/earnest.jpg" alt="Ernest Ice Cream">
+          <h4>Earnest Ice Cream</h4>
+          <ul>Location:
+            <li>Vancouver (3 stores)</li>
+            <li>North Vancouver</li>
+          </ul>
+        </div>
+        <div class="card" data-map="soft-peak">
+          <img src="assets/images/soft-peaks.JPG" alt="Soft Peaks Ice Cream">
+          <h4>Soft Peaks Ice Cream</h4>
+          <ul>Location:
+            <li>Vancouver</li>
+            <li>Burnaby</li>
+            <li>Richmond</li>
+          </ul>
+        </div>
+        <div class="card" data-map="yogen-fruz">
+          <img src="assets/images/yogen-fruz.JPG" alt="Yogen Früz">
+          <h4>Yogen Früz</h4>
+          <ul>Location:
+            <li>Burnaby</li>
+          </ul>
+        </div>
+        <div class="card" data-map="stuffie-pastries">
+          <img src="assets/images/stuffie-pastries.jpg" alt="Stuffies Pastries">
+          <h4>Stuffies Pastries</h4>
+          <ul>Location:
+            <li>North Vancouver</li>
+            <li>Burnaby</li>
+            <li>Surrey</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!--<section class="section-map">
+      <div class="map"></div>
+    </section>-->
+
+
+    <section class="section-bottom">
+      <a href="index.html" class="button">← Back to Home</a>
+    </section>
+  </main>
+  <footer><p><small>© CHISATO NISHIYAMA 2025 all rights reserved.</small></p></footer>
+  <script src="assets/js/map.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/image-map-resizer/1.0.10/js/imageMapResizer.min.js"></script>
+  <script>
+    imageMapResize();
+  </script>
+</body>
+</html>

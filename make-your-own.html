@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ice Cream Project</title>
+  <link rel="stylesheet" href="assets/css/destyle.css">
+  <link rel="stylesheet" href="assets/css/common.css">
+  <link rel="stylesheet" href="assets/css/make-your-own.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Shrikhand&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-wrapper">
+      <a href="index.html"><img class="logo" src="assets/images/logo.png" alt="logo"></a>
+      <div class="menu-wrapper">
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label class="menu-icon" for="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <div class="overlay"></div>
+        <nav class="menu">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="map.html">Map</a></li>
+            <li><a href="make-your-own.html">Make Your Own</a></li>
+          </ul>
+        </nav>
+      </div>
+      <!--
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="map.html">Map</a></li>
+          <li><a href="make-your-own.html">Make Your Own</a></li>
+        </ul>
+      </nav>-->
+    </div>
+  </header>
+  <main>
+    <section class="section-top"><h1>Make Your Own Ice Cream</h1></section>
+    <div class="section-container">
+      <section class="section-preview">
+        <img id="preview_style" class="preview_style" src="assets/images/ice-cream/cone.png" alt="cone or cup">
+        <img id="preview_scoop1" class="preview_scoop1" src="assets/images/ice-cream/vanilla.png" alt="your first scoop">
+        <img id="preview_scoop2" class="preview_scoop2" src="assets/images/ice-cream/chocolate.png" alt="your second scoop">
+        <img id="preview_scoop3" class="preview_scoop3" src="assets/images/ice-cream/strawberry.png" alt="your third scoop">
+      </section>
+      <section class="section-form">
+        <form action="#" method="get">
+          <h4>Choose Your Style</h4>
+          <div class="input-wrapper">
+            <input type="radio" name="style" id="style_cone" value="cone" checked><label for="style_cone">Cone</label>
+            <input type="radio" name="style" id="style_cup" value="cup"><label for="style_cup">Cup</label>
+          </div>
+
+          <h4>How Many Scoops Do You Want?</h4>
+          <!--
+          <input type="radio" name="scoop"  id="scoop_1" value="1" checked><label for="scoop_1">1</label>
+          <input type="radio" name="scoop" id="scoop_2" value="2"><label for="scoop_2">2</label>
+          <input type="radio" name="scoop" id="scoop_3" value="3"><label for="scoop_3">3</label>
+          -->
+          <div class="scoop-slider-container">
+            <div class="scoop-icons">
+              <span><img src="assets/images/icon-1scoop.png" alt="single scoop"></span>
+              <span><img src="assets/images/icon-2scoop.png" alt="double scoop"></span>
+              <span><img src="assets/images/icon-3scoop.png" alt="triple scoop"></span>
+            </div>
+            <div class="scoop-slider">
+              <div class="slider-line"></div>
+              <div class="slider-dots">
+                <span class="dot" data-value="1"></span>
+                <span class="dot" data-value="2"></span>
+                <span class="dot" data-value="3"></span>
+              </div>
+              <input type="range" id="scoop_range" min="1" max="3" step="1" value="3">
+            </div>
+            <div class="scoop-labels">
+              <span>1</span>
+              <span>2</span>
+              <span>3</span>
+            </div>
+          </div>
+
+          <div class="ice-cream_flavor1">
+            <h4>Choose Your First Flavor</h4>
+            <div class="input-wrapper ">
+              <input type="radio" name="flavor1" id="flavor1_vanilla" value="vanilla" checked><label for="flavor1_vanilla">Vanilla</label>
+              <input type="radio" name="flavor1" id="flavor1_chocolate" value="chocolate"><label for="flavor1_chocolate">Chocolate</label>
+              <input type="radio" name="flavor1" id="flavor1_strawberry" value="strawberry"><label for="flavor1_strawberry">Strawberry</label>
+              <input type="radio" name="flavor1" id="flavor1_matcha" value="matcha"><label for="flavor1_matcha">Matcha</label>
+              <input type="radio" name="flavor1" id="flavor1_milk" value="milk"><label for="flavor1_milk">Milk</label>
+            </div>
+          </div>
+
+          <div class="ice-cream_flavor2">
+            <h4>Choose Your Second Flavor?</h4>
+            <div class="input-wrapper">
+              <input type="radio" name="flavor2" id="flavor2_vanilla" value="vanilla"><label for="flavor2_vanilla">Vanilla</label>
+              <input type="radio" name="flavor2" id="flavor2_chocolate" value="chocolate" checked><label for="flavor2_chocolate">Chocolate</label>
+              <input type="radio" name="flavor2" id="flavor2_strawberry" value="strawberry"><label for="flavor2_strawberry">Strawberry</label>
+              <input type="radio" name="flavor2" id="flavor2_matcha" value="matcha"><label for="flavor2_matcha">Matcha</label>
+              <input type="radio" name="flavor2" id="flavor2_milk" value="milk"><label for="flavor2_milk">Milk</label>
+            </div>
+          </div>
+
+          <div class="ice-cream_flavor3">
+            <h4>Choose Your Third Flavor</h4>
+            <div class="input-wrapper">
+              <input type="radio" name="flavor3" id="flavor3_vanilla" value="vanilla"><label for="flavor3_vanilla">Vanilla</label>
+              <input type="radio" name="flavor3" id="flavor3_chocolate" value="chocolate"><label for="flavor3_chocolate">Chocolate</label>
+              <input type="radio" name="flavor3" id="flavor3_strawberry" value="strawberry" checked><label for="flavor3_strawberry">Strawberry</label>
+              <input type="radio" name="flavor3" id="flavor3_matcha" value="matcha"><label for="flavor3_matcha">Matcha</label>
+              <input type="radio" name="flavor3" id="flavor3_milk" value="milk"><label for="flavor3_milk">Milk</label>
+            </div>
+          </div>
+          <!--
+          <div class="ice-cream_topping">
+            <h4>Add Your Toppings</h4>
+            <div class="input-wrapper">
+              <input type="checkbox" name="topping" id="topping_chocochip" value="chocochip"><label for="topping_chocochip">Chocolate Chips</label>
+              <input type="checkbox" name="topping" id="topping_sprinkles" value="sprinkles"><label for="topping_sprinkles">Sprinkles</label>
+              <input type="checkbox" name="topping" id="topping_cookie" value="cookie"><label for="topping_cookie">Cookie Crumbs</label>
+              <input type="checkbox" name="topping" id="topping_chocolate" value="chocolate"><label for="topping_chocolate">Chocolate Sauce</label>
+              <input type="checkbox" name="topping" id="topping_caramel" value="caramel"><label for="topping_caramel">Caramel Sauce</label>
+              <input type="checkbox" name="topping" id="topping_nuts" value="nuts"><label for="topping_nuts">Crushed Nuts</label>
+              <input type="checkbox" name="topping" id="topping_strawberry" value="strawberry"><label for="topping_strawberry">Fresh Strawberries</label>
+              <input type="checkbox" name="topping" id="topping_mochi" value="mochi"><label for="topping_mochi">Mochi</label>
+            </div>
+          </div>-->
+        </form>
+      </section>
+    </div>
+    <section class="section-bottom">
+      <a href="index.html" class="button">← Back to Home</a>
+    </section>
+  </main>
+  <footer><p><small>© CHISATO NISHIYAMA 2025 all rights reserved.</small></p></footer>
+  <script defer src="assets/js/make-your-own-ice-cream.js"></script>
+</body>
+</html>
